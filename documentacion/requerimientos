@@ -1,0 +1,12 @@
+RQ.
+MÉDICO:
+-   En la aplicación todo medico debe autenticarse con numero de cédula y contraseña, en caso de no existir debera permitirsele su registro con sus datos de indentificación, nombres y apellidos, barrio, teléfono, fecha nacimiento y especialidad.
+-   Al médico le tiene que permitir abrir el listado de las citas por dia que tiene asignadas donde debe poder visualizar los datos del paciente, identificacion, nombre, apellido, edad.
+-   El medico podrá seleccionar un paciente para su atención generando la descrpción de la cita, la formula médica y los exámenes recomendados que deberan llegar via correo electronico al paciente. Deberá dar por cerrada la cita al finalizar la atención.
+-   El médico podrá cerrar una cita con observaciones de inasistencia cuando un paciente no se presente.
+-   El medico podrá visualizar el listado de citas atendidas e inasistencias seleccionando una fecha particular.
+
+AMBOS CASOS:
+-   En el proyecto deben manejarse mínimo 5 especialidades para soicitar las citas con los medicos expertos o para asignarlas al medico experto.
+-   La infomación deberá remitirse en archivos binarios  utilizando la libreria que se compartira en la direccion www.archivos binarios.com.
+-   El estudiante podrá adicionar funcionalidades o datos según su conveniencia en pro de conseguir el objetivo del producto.
